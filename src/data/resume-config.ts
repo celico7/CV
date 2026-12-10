@@ -182,13 +182,12 @@ export const resumeConfig: ResumeConfig = {
 			school: { fr: 'Université Côte d’Azur - Cannes' },
 			degree: { fr: 'Master 1 Humanités et Industries Créatives' },
 			specialty: { fr: 'Parcours P2i (Pratiques Immersives et Interactives)' },
-			period: 'Actuellement',
+			period: '2026 - en cours',
 			highlights: {
 				fr: [
-					'Réalité virtuelle',
-					'Réalité augmentée',
-          'Développement de jeux vidéo',
-					'Création de projets immersifs',
+          'Développement de jeux vidéo en C#',
+					'Développement pour de la réalité augmentée',
+					'Création de projets immersifs (VR/AR)',
 				],
 			},
 		},
