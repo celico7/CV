@@ -8,6 +8,9 @@ export const resumeConfig: ResumeConfig = {
 		title: {
 			fr: 'Étudiante en développement web',
 		},
+		subtitle: {
+			fr: 'Recherche d’un stage en développement web de 4 mois à partir d’avril 2027',
+		},
 	},
 
 	seo: {
@@ -65,8 +68,9 @@ export const resumeConfig: ResumeConfig = {
 			],
 		},
 		{
-			title: { fr: 'Développement web' },
+			title: { fr: 'Développement informatique' },
 			type: 'badges',
+			badgeColor: '#7c5295',
 			items: [
 				{ name: 'HTML' },
 				{ name: 'CSS' },
@@ -79,22 +83,23 @@ export const resumeConfig: ResumeConfig = {
 				{ name: 'Tailwind' },
 				{ name: 'Symfony' },
 				{ name: 'Laravel' },
+        { name: 'C#' },
 			],
 		},
 		{
 			title: { fr: 'Outils & IA' },
 			type: 'badges',
+			badgeColor: '#7c5295',
 			items: [
 				{ name: 'VSCode' },
 				{ name: 'Git' },
 				{ name: 'GitHub Copilot' },
+        { name: 'Claude Code' },
 				{ name: 'PhpMyAdmin' },
 				{ name: 'Unity' },
 				{ name: 'Unreal Engine' },
 				{ name: 'Blender' },
 				{ name: 'Figma' },
-				{ name: 'Illustrator' },
-				{ name: 'Photoshop' },
 			],
 		},
 	],
@@ -107,9 +112,9 @@ export const resumeConfig: ResumeConfig = {
 			type: { fr: 'Stage' },
 			period: { fr: 'Février - Juin 2026' },
 			description: {
-				fr: 'Conception et développement d\'applications web internes en Laravel : analyse des besoins métier, architecture applicative, interfaces utilisateur et automatisation.',
+				fr: 'Conception et développement d\'applications web internes en Laravel et mise en ligne du site web : analyse des besoins métier, architecture applicative, interfaces utilisateur et automatisation.',
 			},
-			techs: ['Laravel', 'PHP', 'Tailwind', 'MySQL', 'GitHub Copilot'],
+			techs: ['Laravel', 'PHP', 'Tailwind', 'MySQL', 'Claude Code'],
 			isHighlighted: true,
 			details: {
 				context: {
@@ -126,7 +131,7 @@ export const resumeConfig: ResumeConfig = {
 					],
 				},
 				env: {
-					fr: 'Laravel / PHP / Tailwind CSS / MySQL / Figma / GitHub Copilot',
+					fr: 'Laravel / PHP / Tailwind CSS / MySQL / Figma / Claude Code',
 				},
 			},
 		},
@@ -137,7 +142,7 @@ export const resumeConfig: ResumeConfig = {
 			type: { fr: 'Stage + Intérim' },
 			period: { fr: 'Mai - Août 2025' },
 			description: {
-				fr: 'Conception centrée utilisateur en contexte critique : interfaces et analyse ergonomique de l\'écran d\'un défibrillateur, en collaboration directe avec la BSPP.',
+				fr: 'Conception centrée utilisateur en contexte critique : interfaces et analyse ergonomique de l\'écran d\'un défibrillateur, en collaboration directe avec la Brigade de sapeurs-pompiers de Paris.',
 			},
 			techs: ['Figma', 'UI/UX Design'],
 			details: {
@@ -180,18 +185,18 @@ export const resumeConfig: ResumeConfig = {
 			period: 'Actuellement',
 			highlights: {
 				fr: [
-					'Jeux vidéo',
 					'Réalité virtuelle',
 					'Réalité augmentée',
-					'Création audiovisuelle immersive',
+          'Développement de jeux vidéo',
+					'Création de projets immersifs',
 				],
 			},
 		},
 		{
 			school: { fr: 'IUT de Haguenau' },
-			degree: { fr: 'BUT Métiers du Multimédia et de l\'Internet - 3ème année' },
+			degree: { fr: 'BUT Métiers du Multimédia et de l\'Internet' },
 			specialty: { fr: 'Parcours Développement web et dispositifs interactifs' },
-			period: 'Depuis 2023',
+			period: '2023-2026',
 			highlights: {
 				fr: [
 					'Conception de services numériques (UX, accessibilité)',

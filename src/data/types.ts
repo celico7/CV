@@ -20,6 +20,7 @@ export interface SkillCategory {
   title: LocalizedString
   type: 'badges' | 'text' | 'languages'
   items: SkillItem[]
+  badgeColor?: string
 }
 
 export interface SkillItem {

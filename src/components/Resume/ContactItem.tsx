@@ -45,7 +45,7 @@ export function ContactItem({ type, label, href }: ContactItemProps) {
     <span className="relative inline-flex items-center gap-1 after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:bg-resume-primary after:origin-left after:scale-x-0 group-hover:after:scale-x-100 after:transition-transform after:duration-300">
       {label}
       {isExternal && (
-        <ExternalLinkIcon className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 shrink-0" />
+        <ExternalLinkIcon className="w-3 h-3 shrink-0" aria-hidden="true" />
       )}
     </span>
   )
@@ -112,6 +112,7 @@ export function ContactItem({ type, label, href }: ContactItemProps) {
         href={resolvedHref}
         target={isExternal ? '_blank' : undefined}
         rel={isExternal ? 'noopener noreferrer' : undefined}
+        aria-label={isExternal ? `${label} — ouvre un lien externe dans un nouvel onglet` : undefined}
         className="group flex items-center gap-3 text-sm text-resume-text-secondary hover:text-resume-primary transition-colors duration-200"
       >
         <span className="text-resume-primary group-hover:scale-115 transition-transform duration-200">

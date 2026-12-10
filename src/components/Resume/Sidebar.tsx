@@ -105,7 +105,7 @@ export function Sidebar() {
                 <div className="flex flex-wrap gap-2">
                   {category.items.map((item) => {
                     const techName = typeof item.name === 'string' ? item.name : Object.values(item.name)[0]
-                    return <TechBadge key={techName} tech={techName} color={item.color} />
+                    return <TechBadge key={techName} tech={techName} color={item.color ?? category.badgeColor} />
                   })}
                 </div>
               )}
